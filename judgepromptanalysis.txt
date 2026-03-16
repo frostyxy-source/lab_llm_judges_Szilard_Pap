@@ -1,0 +1,8 @@
+Bias Analysis:
+The plan was to create the prompt to fulfil the criteria of a bank, but since this judge hasn't been run yet my analysis is predictive:
+-llms favour longer responses
+-formal language will be higher than plain language, even if pplain language more understandable for the customer
+-Warmth is subjective.
+-Subjective criteria like "absence of condescension" are hard to score consistently across different model runs
+-Without calibration anchors, scores will likely cluster around 3–4 rather than using the full 1–5 range
+-The judge has no banking domain knowledge, so therefore it cant flag legally risky suggestions like recommending a co signer.

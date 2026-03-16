@@ -1,0 +1,5 @@
+What I built
+A two-stage pipeline in llm_judge_evaluation.ipynb that generates loan rejection letters with gpt-4o-mini, then scores them using the same model as an LLM judge. The judge evaluates warmth, clarity, constructiveness, professionalism, and absence of condescension, returning structured JSON for each letter. Five test cases cover the failure modes that actually matter: standard rejection, FCRA compliance, incomplete input, and a fair lending pair to check for differential treatment.
+Key findings
+Average score was 4.1/5. Professionalism was the strongest dimension, condescension the weakest  the model kept suggesting applicants "work on" their finances, which the judge flagged every time. Fair lending passed with a 0.0 delta between the two applicant names. The edge case also behaved well, using placeholders instead of hallucinating details.
+Total pipeline cost: $0.0024 across all five cases. Average time per letter: 10.1 seconds.
